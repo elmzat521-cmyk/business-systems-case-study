@@ -1,2 +1,12 @@
 __pycache__/
 *.sqlite*
+
+# Local settings and sensitive files
+.DS_Store
+.venv/
+.env
+.env.*
+!.env.example
+CLAUDE.local.md
+.claude/settings.local.json
+local/
